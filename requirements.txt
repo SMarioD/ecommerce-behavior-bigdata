@@ -7,3 +7,4 @@ jupyterlab==4.2.5
 matplotlib==3.9.2
 plotly==5.24.1
 streamlit==1.39.0
+kafka-python==2.0.2
